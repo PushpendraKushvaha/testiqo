@@ -1,0 +1,2231 @@
+{
+	"info": {
+		"_postman_id": "11abea55-d24b-4f57-ad28-7ee4c885b81e",
+		"name": "Testiqo",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "24104591",
+		"_collection_link": "https://lively-eclipse-136013.postman.co/workspace/Testiqo-offical~564b3acd-7210-499f-a0df-132cb3d617e4/collection/24104591-11abea55-d24b-4f57-ad28-7ee4c885b81e?action=share&creator=24104591&source=collection_link"
+	},
+	"item": [
+		{
+			"name": "Domain",
+			"item": [
+				{
+					"name": "GET",
+					"item": [
+						{
+							"name": "Get All Domain",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/domain"
+							},
+							"response": [
+								{
+									"name": "Get All Domain",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/domain"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 09:04:16 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": [\n        {\n            \"name\": \"Android\",\n            \"uid\": \"a7282870-31e4-4333-9880-d9093896bd03\"\n        },\n        {\n            \"name\": \"Python\",\n            \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n        },\n        {\n            \"name\": \"Java\",\n            \"uid\": \"efa2ec9a-1daf-4ef9-b855-3d7c3db95231\"\n        },\n        {\n            \"name\": \"iOS\",\n            \"uid\": \"1f067d3c-3c5b-4c3f-808a-f155e44a68b5\"\n        }\n    ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "POST",
+					"item": [
+						{
+							"name": "Save Domain",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"ROR\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/domain"
+							},
+							"response": [
+								{
+									"name": "Save Domain",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n    \"name\": \"ROR\"\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/domain"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 09:04:59 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Domain : ROR is saved successfully\",\n    \"data\": {\n        \"name\": \"ROR\",\n        \"uid\": \"36b9bd16-9ce9-45a1-9a54-019b392d57ee\"\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "DELETE",
+					"item": [
+						{
+							"name": "Delete Domain",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/domain/1f067d3c-3c5b-4c3f-808a-f155e44a68b5"
+							},
+							"response": [
+								{
+									"name": "Delete Domain",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/domain/1f067d3c-3c5b-4c3f-808a-f155e44a68b5"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 09:07:29 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Domain is deleted successfully\"\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Topic",
+			"item": [
+				{
+					"name": "GET",
+					"item": [
+						{
+							"name": "Get All Topic",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/topic"
+							},
+							"response": [
+								{
+									"name": "Get All Topic",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/topic"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 10:09:04 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": [\n        {\n            \"domainUid\": \"5d189fbc-200c-428f-988e-d34728a024af\",\n            \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n            \"name\": \"Looping\"\n        },\n        {\n            \"domainUid\": \"a7282870-31e4-4333-9880-d9093896bd03\",\n            \"uid\": \"6cfc8ba9-b897-4c65-b85c-baae38d14510\",\n            \"name\": \"Andorid Permissions\"\n        },\n        {\n            \"domainUid\": \"efa2ec9a-1daf-4ef9-b855-3d7c3db95231\",\n            \"uid\": \"53e13ad6-053d-4029-bb8a-07435c35f3d8\",\n            \"name\": \"Garbage Collector\"\n        }\n    ]\n}"
+								}
+							]
+						},
+						{
+							"name": "Get Topic By Domain UID",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/topic/domain/5d189fbc-200c-428f-988e-d34728a024af"
+							},
+							"response": [
+								{
+									"name": "Get Topic By Domain UID",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/topic/domain/5d189fbc-200c-428f-988e-d34728a024af"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 10:09:29 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": [\n        {\n            \"domainUid\": \"5d189fbc-200c-428f-988e-d34728a024af\",\n            \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n            \"name\": \"Looping\"\n        }\n    ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "POST",
+					"item": [
+						{
+							"name": "Save Topic",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"domain\": {\r\n    \"name\": \"Java\",\r\n    \"uid\": \"efa2ec9a-1daf-4ef9-b855-3d7c3db95231\"\r\n  },\r\n  \"name\": \"Garbage Collector\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/topic"
+							},
+							"response": [
+								{
+									"name": "Save Topic",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"domain\": {\r\n    \"name\": \"Java\",\r\n    \"uid\": \"efa2ec9a-1daf-4ef9-b855-3d7c3db95231\"\r\n  },\r\n  \"name\": \"Garbage Collector\"\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/topic"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 10:06:35 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Topic : Garbage Collector is saved successfully\",\n    \"data\": {\n        \"domainUid\": \"efa2ec9a-1daf-4ef9-b855-3d7c3db95231\",\n        \"uid\": \"53e13ad6-053d-4029-bb8a-07435c35f3d8\",\n        \"name\": \"Garbage Collector\"\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "DELETE",
+					"item": [
+						{
+							"name": "Delete Topic",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/topic/53e13ad6-053d-4029-bb8a-07435c35f3d8"
+							},
+							"response": [
+								{
+									"name": "Delete Topic",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/topic/53e13ad6-053d-4029-bb8a-07435c35f3d8"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 10:11:44 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Topic is deleted successfully\"\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Question",
+			"item": [
+				{
+					"name": "GET",
+					"item": [
+						{
+							"name": "Get All Question",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/question"
+							},
+							"response": [
+								{
+									"name": "Get All Question",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/question"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 11:28:13 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": [\n        {\n            \"uid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\n            \"question\": \"Why Python ?\",\n            \"type\": \"MCQ\",\n            \"marks\": 1,\n            \"theoretical\": false,\n            \"archive\": false,\n            \"complexity\": \"EASY\",\n            \"domain\": {\n                \"name\": \"Python\",\n                \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n            },\n            \"topic\": {\n                \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n                \"name\": \"Looping\"\n            }\n        }\n    ]\n}"
+								}
+							]
+						},
+						{
+							"name": "Get Question By UID",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/question/91f7be5c-7384-45d4-bed5-73f34f5a4d9f"
+							},
+							"response": [
+								{
+									"name": "Get Question By UID",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/question/91f7be5c-7384-45d4-bed5-73f34f5a4d9f"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 11:32:36 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"uid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\n        \"question\": \"Why Python ?\",\n        \"type\": \"MCQ\",\n        \"domain\": {\n            \"name\": \"Python\",\n            \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n        },\n        \"topic\": {\n            \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n            \"name\": \"Looping\"\n        },\n        \"questionMcq\": [\n            {\n                \"option\": \"Python AI is awesome\",\n                \"answer\": true\n            }\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "POST",
+					"item": [
+						{
+							"name": "Save Question",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"question\": \"What is Python ?\",\r\n  \"type\": \"MCQ\",\r\n  \"domain\": {\r\n    \"name\": \"Python\",\r\n    \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\r\n  },\r\n  \"topic\": {\r\n    \"name\": \"Looping\",\r\n    \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\"\r\n  },\r\n  \"questionMcq\": [\r\n    {\r\n      \"option\": \"Python is flexible language\",\r\n      \"answer\": true\r\n    }\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/question"
+							},
+							"response": [
+								{
+									"name": "Save Question",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"question\": \"What is Python ?\",\r\n  \"type\": \"MCQ\",\r\n  \"domain\": {\r\n    \"name\": \"Python\",\r\n    \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\r\n  },\r\n  \"topic\": {\r\n    \"name\": \"Looping\",\r\n    \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\"\r\n  },\r\n  \"questionMcq\": [\r\n    {\r\n      \"option\": \"Python is flexible language\",\r\n      \"answer\": true\r\n    }\r\n  ]\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/question"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 11:28:42 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Question : What is Python ? is saved successfully\",\n    \"data\": {\n        \"uid\": \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\",\n        \"question\": \"What is Python ?\",\n        \"type\": \"MCQ\",\n        \"domain\": {\n            \"name\": \"Python\",\n            \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n        },\n        \"topic\": {\n            \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n            \"name\": \"Looping\"\n        },\n        \"questionMcq\": [\n            {\n                \"option\": \"Python is flexible language\",\n                \"answer\": true\n            }\n        ]\n    }\n}"
+								}
+							]
+						},
+						{
+							"name": "Question Filter",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"search\": \"What\",\r\n  \"archive\": false,\r\n  \"complexity\": \"EASY\",\r\n  \"topic\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\r\n  \"domain\": \"5d189fbc-200c-428f-988e-d34728a024af\",\r\n  \"page\": 0,\r\n  \"size\": 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/question/filter"
+							},
+							"response": [
+								{
+									"name": "Question Filter",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"search\": \"What\",\r\n  \"archive\": false,\r\n  \"complexity\": \"EASY\",\r\n  \"topic\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\r\n  \"domain\": \"5d189fbc-200c-428f-988e-d34728a024af\",\r\n  \"page\": 0,\r\n  \"size\": 2\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/question/filter"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 14:03:39 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"totalItems\": 1,\n    \"totalPages\": 1,\n    \"currentPage\": 0,\n    \"data\": [\n        {\n            \"uid\": \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\",\n            \"question\": \"What is Python ?\",\n            \"type\": \"MCQ\",\n            \"marks\": 1,\n            \"theoretical\": false,\n            \"archive\": false,\n            \"complexity\": \"EASY\",\n            \"domain\": {\n                \"name\": \"Python\",\n                \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n            },\n            \"topic\": {\n                \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n                \"name\": \"Looping\"\n            }\n        }\n    ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "PUT",
+					"item": [
+						{
+							"name": "Update Question",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"uid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\r\n  \"question\": \"Why Python ?\",\r\n  \"type\": \"MCQ\",\r\n  \"topic\": {\r\n    \"name\": \"Looping\",\r\n    \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\"\r\n  },\r\n  \"questionMcq\": [\r\n    {\r\n      \"option\": \"Python AI is awesome\",\r\n      \"answer\": true\r\n    }\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/question"
+							},
+							"response": [
+								{
+									"name": "Update Question",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"uid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\r\n  \"question\": \"Why Python ?\",\r\n  \"type\": \"MCQ\",\r\n  \"topic\": {\r\n    \"name\": \"Looping\",\r\n    \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\"\r\n  },\r\n  \"questionMcq\": [\r\n    {\r\n      \"option\": \"Python AI is awesome\",\r\n      \"answer\": true\r\n    }\r\n  ]\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/question"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 11:29:08 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Exam : Why Python ? is updated successfully\",\n    \"data\": {\n        \"uid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\n        \"question\": \"Why Python ?\",\n        \"type\": \"MCQ\",\n        \"domain\": {\n            \"name\": \"Python\",\n            \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n        },\n        \"topic\": {\n            \"uid\": \"6537ab9f-3d6c-45d6-9edb-3757015b32e9\",\n            \"name\": \"Looping\"\n        },\n        \"questionMcq\": [\n            {\n                \"option\": \"Python AI is awesome\",\n                \"answer\": true\n            }\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "PATCH",
+					"item": [
+						{
+							"name": "Delete Question By UID",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/question/91f7be5c-7384-45d4-bed5-73f34f5a4d9f"
+							},
+							"response": [
+								{
+									"name": "Delete Question By UID",
+									"originalRequest": {
+										"method": "PATCH",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/question/91f7be5c-7384-45d4-bed5-73f34f5a4d9f"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 11:33:14 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Question is deleted successfully\"\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Exam",
+			"item": [
+				{
+					"name": "GET",
+					"item": [
+						{
+							"name": "Get Exam By UID",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/exam/28efb572-a14d-4343-9cfc-2505389cb402"
+							},
+							"response": [
+								{
+									"name": "Get Exam By UID",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/exam/28efb572-a14d-4343-9cfc-2505389cb402"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:08:14 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\n        \"name\": \"Test - exam\",\n        \"description\": \"This is test exam\",\n        \"duration\": 2,\n        \"totalMarks\": 2,\n        \"passMarks\": 2,\n        \"examCode\": \"TQANMKC23071711\",\n        \"domain\": {\n            \"name\": \"Python\",\n            \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n        }\n    }\n}"
+								}
+							]
+						},
+						{
+							"name": "View Exam With Question Details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/exam/view/28efb572-a14d-4343-9cfc-2505389cb402"
+							},
+							"response": [
+								{
+									"name": "View Exam With Question Details",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/exam/view/28efb572-a14d-4343-9cfc-2505389cb402"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:08:34 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"The exam details have been fetched successfully\",\n    \"data\": {\n        \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\n        \"name\": \"Test - exam\",\n        \"description\": \"This is test exam\",\n        \"duration\": 2,\n        \"totalMarks\": 2,\n        \"passMarks\": 2,\n        \"examCode\": \"TQANMKC23071711\",\n        \"question\": [\n            null\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "POST",
+					"item": [
+						{
+							"name": "Save Exam",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"name\": \"Mid-sem-exam\",\r\n  \"description\": \"This is middle sem exam\",\r\n  \"duration\": 50,\r\n  \"domain\": {\r\n    \"name\": \"Android\",\r\n    \"uid\": \"a7282870-31e4-4333-9880-d9093896bd03\"\r\n  },\r\n  \"totalMarks\": 200,\r\n  \"passMarks\": 200,\r\n  \"negativeScoringEnabled\":true,\r\n  \"deductionMarks\":12\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/exam"
+							},
+							"response": [
+								{
+									"name": "Save Exam",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Mid-sem-exam\",\r\n  \"description\": \"This is middle sem exam\",\r\n  \"duration\": 50,\r\n  \"domain\": {\r\n    \"name\": \"Android\",\r\n    \"uid\": \"a7282870-31e4-4333-9880-d9093896bd03\"\r\n  },\r\n  \"totalMarks\": 200,\r\n  \"passMarks\": 200\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/exam"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:09:58 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Exam : Mid-sem-exam is saved successfully\",\n    \"data\": {\n        \"uid\": \"cc446e07-9bbf-4dc2-a1c4-995f43ab0a0c\",\n        \"name\": \"Mid-sem-exam\",\n        \"description\": \"This is middle sem exam\",\n        \"duration\": 50,\n        \"totalMarks\": 200,\n        \"passMarks\": 200,\n        \"examCode\": \"TQANXHN23071917\",\n        \"domain\": {\n            \"name\": \"Android\",\n            \"uid\": \"a7282870-31e4-4333-9880-d9093896bd03\"\n        }\n    }\n}"
+								}
+							]
+						},
+						{
+							"name": "Exam Filter",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"archive\": false,\r\n  \"search\": \"exam\",\r\n  \"domain\": \"5d189fbc-200c-428f-988e-d34728a024af\",\r\n  \"page\": 0,\r\n  \"size\": 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/exam/filter"
+							},
+							"response": [
+								{
+									"name": "Exam Filter",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"archive\": false,\r\n  \"search\": \"exam\",\r\n  \"domain\": \"5d189fbc-200c-428f-988e-d34728a024af\",\r\n  \"page\": 0,\r\n  \"size\": 2\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/exam/filter"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:09:20 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"totalItems\": 2,\n    \"totalPages\": 1,\n    \"currentPage\": 0,\n    \"data\": [\n        {\n            \"uid\": \"4fa1f3eb-f142-4bd9-b4ef-5cc8339db7bc\",\n            \"name\": \"Mid-sem-exam\",\n            \"description\": \"This is middle sem exam\",\n            \"duration\": 50,\n            \"totalMarks\": 200,\n            \"passMarks\": 200,\n            \"examCode\": \"TQANJQQ23071418\",\n            \"domain\": {\n                \"name\": \"Android\",\n                \"uid\": \"a7282870-31e4-4333-9880-d9093896bd03\"\n            }\n        },\n        {\n            \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\n            \"name\": \"Test - exam\",\n            \"description\": \"This is test exam\",\n            \"duration\": 2,\n            \"totalMarks\": 2,\n            \"passMarks\": 2,\n            \"examCode\": \"TQANMKC23071711\",\n            \"domain\": {\n                \"name\": \"Python\",\n                \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n            }\n        }\n    ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "PUT",
+					"item": [
+						{
+							"name": "Update Exam",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"name\": \"Test - exam\",\r\n  \"description\": \"This is test exam\",\r\n  \"duration\": 2,\r\n  \"totalMarks\": 2,\r\n  \"passMarks\": 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/exam"
+							},
+							"response": [
+								{
+									"name": "Update Exam",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"name\": \"Test - exam\",\r\n  \"description\": \"This is test exam\",\r\n  \"duration\": 2,\r\n  \"totalMarks\": 2,\r\n  \"passMarks\": 2\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/exam"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:09:44 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Exam : Test - exam is updated successfully\",\n    \"data\": {\n        \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\n        \"name\": \"Test - exam\",\n        \"description\": \"This is test exam\",\n        \"duration\": 2,\n        \"totalMarks\": 2,\n        \"passMarks\": 2,\n        \"examCode\": \"TQANMKC23071711\",\n        \"domain\": {\n            \"name\": \"Python\",\n            \"uid\": \"5d189fbc-200c-428f-988e-d34728a024af\"\n        }\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "PATCH",
+					"item": [
+						{
+							"name": "Delete Exam",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/exam/28efb572-a14d-4343-9cfc-2505389cb402"
+							},
+							"response": [
+								{
+									"name": "Delete Exam",
+									"originalRequest": {
+										"method": "PATCH",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/exam/28efb572-a14d-4343-9cfc-2505389cb402"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:10:18 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Exam is deleted successfully\"\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Exam-Question",
+			"item": [
+				{
+					"name": "GET",
+					"item": [
+						{
+							"name": "Get Exam Question By Exam UID",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/exam-question/28efb572-a14d-4343-9cfc-2505389cb402"
+							},
+							"response": [
+								{
+									"name": "Get Exam Question By Exam UID",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/exam-question/28efb572-a14d-4343-9cfc-2505389cb402"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:25:47 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": [\n        {\n            \"uid\": \"808e5561-58cd-4b58-8a11-875486a88c0e\",\n            \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\"\n        }\n    ]\n}"
+								}
+							]
+						},
+						{
+							"name": "Get Exam Question With Code & Result",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/exam-question/exam/TQPYLIP23071917/9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe"
+							},
+							"response": [
+								{
+									"name": "Get Exam Question With Code & Result",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/exam-question/exam/TQPYLIP23071917/9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:41:35 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"questionUid\": \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\",\n        \"question\": \"What is Python ?\",\n        \"type\": \"MCQ\",\n        \"remainingQuestion\": 0,\n        \"questionMcq\": [\n            {\n                \"option\": \"Python is flexible language\",\n                \"uid\": \"4008fcdf-7b0b-483a-b43d-63c54d077170\"\n            }\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "PUT",
+					"item": [
+						{
+							"name": "Update Exam Question",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"questionUids\": [\r\n    \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\"\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/exam-question"
+							},
+							"response": [
+								{
+									"name": "Update Exam Question",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"questionUids\": [\r\n    \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\"\r\n  ]\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/exam-question"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:32:03 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Question successfully added in exam\",\n    \"data\": {\n        \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\"\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "POST",
+					"item": [
+						{
+							"name": "Save Exam Question",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"questionUids\": [\r\n    \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\"\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/exam-question"
+							},
+							"response": [
+								{
+									"name": "Save Exam Question",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"questionUids\": [\r\n    \"6ae29575-0be2-4e5d-b9f6-43172976ca6b\"\r\n  ]\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/exam-question"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:31:16 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Question successfully added in exam\",\n    \"data\": {\n        \"examUid\": \"28efb572-a14d-4343-9cfc-2505389cb402\"\n    }\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Result",
+			"item": [
+				{
+					"name": "GET",
+					"item": [
+						{
+							"name": "Get Result By UID",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/result/9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe"
+							},
+							"response": [
+								{
+									"name": "Get Result By UID",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/result/9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:55:46 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"The exam result has been successfully fetched.\",\n    \"data\": {\n        \"uid\": \"9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe\",\n        \"email\": \"james@gmail.com\",\n        \"marks\": 1,\n        \"passed\": false,\n        \"candidate\": \"James\",\n        \"correct\": 1,\n        \"incorrect\": 0\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "POST",
+					"item": [
+						{
+							"name": "Save Result",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"james@gmail.com\",\r\n  \"candidate\": \"James\",\r\n  \"exam\": {\r\n    \"examCode\": \"TQPYLIP23071917\"\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/result"
+							},
+							"response": [
+								{
+									"name": "Save Result",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"email\": \"james@gmail.com\",\r\n  \"candidate\": \"James\",\r\n  \"exam\": {\r\n    \"examCode\": \"TQPYLIP23071917\"\r\n  }\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/result"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:54:14 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Candidate : James is saved successfully\",\n    \"data\": {\n        \"uid\": \"a89529a3-61ef-4935-8077-f841a76a9be4\",\n        \"candidate\": \"James\",\n        \"email\": \"james@gmail.com\",\n        \"examCode\": \"TQPYLIP23071917\"\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "PUT",
+					"item": [
+						{
+							"name": "Update Result",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"uid\": \"9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe\",\r\n    \"questionUid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\r\n    \"optionUid\": \"f865f801-eecb-48cb-9491-e607ca268032\",\r\n    \"questionNo\": 1,\r\n    \"submitted\": true,\r\n    \"markAsReview\": true\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/result"
+							},
+							"response": [
+								{
+									"name": "Update Result",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"uid\": \"9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe\",\r\n  \"questionUid\": \"91f7be5c-7384-45d4-bed5-73f34f5a4d9f\",\r\n  \"optionUid\": \"f865f801-eecb-48cb-9491-e607ca268032\",\r\n  \"questionNo\": 1,\r\n  \"submitted\": true\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/result"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 13:03:32 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"uid\": \"9845998f-ebf3-4ea2-ae9e-b24ffcbf4bbe\",\n        \"candidate\": \"James\",\n        \"email\": \"james@gmail.com\"\n    }\n}"
+								}
+							]
+						},
+						{
+							"name": "Update Result Agree",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"agree\": true\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": "{{baseUrl}}/testiqo-engine/api/result/agree"
+							},
+							"response": [
+								{
+									"name": "Update Result Agree",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"uid\": \"28efb572-a14d-4343-9cfc-2505389cb402\",\r\n  \"agree\": true\r\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": "{{baseUrl}}/testiqo-engine/api/result/agree"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:56:08 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Exam result : 28efb572-a14d-4343-9cfc-2505389cb402 is updated successfully\"\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Dashboard",
+			"item": [
+				{
+					"name": "Question",
+					"item": [
+						{
+							"name": "Question Summary",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/question/question-summary"
+							},
+							"response": [
+								{
+									"name": "Question Summary",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/question/question-summary"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 11:32:54 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"question\": 2,\n        \"summary\": [\n            {\n                \"domain\": \"Python\",\n                \"total\": 2,\n                \"topic\": [\n                    {\n                        \"topic\": \"Looping\",\n                        \"total\": 2\n                    }\n                ]\n            }\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Exam",
+					"item": [
+						{
+							"name": "Exam Summary",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/exam/exam-summary"
+							},
+							"response": [
+								{
+									"name": "Exam Summary",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/exam/exam-summary"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:09:02 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"total\": 2,\n        \"summary\": [\n            {\n                \"domain\": \"Python\",\n                \"total\": 1\n            },\n            {\n                \"domain\": \"Android\",\n                \"total\": 1\n            }\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Result",
+					"item": [
+						{
+							"name": "Get Result Success Ratio",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/result/success-ratio"
+							},
+							"response": [
+								{
+									"name": "Get Result Success Ratio",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/result/success-ratio"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:55:29 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"total\": 0,\n        \"domain\": [\n            {\n                \"name\": \"Python\",\n                \"total\": 2,\n                \"totalPass\": 0,\n                \"totalFail\": 2,\n                \"passPercentage\": 0,\n                \"failPercentage\": 100\n            }\n        ]\n    }\n}"
+								}
+							]
+						},
+						{
+							"name": "Get Exam Result Concluded",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/result/exam-concluded"
+							},
+							"response": [
+								{
+									"name": "Get Exam Result Concluded",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/result/exam-concluded"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:55:15 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": {\n        \"total\": 2,\n        \"summary\": [\n            {\n                \"domain\": \"Python\",\n                \"total\": 2\n            }\n        ]\n    }\n}"
+								}
+							]
+						},
+						{
+							"name": "Get Result Details Monthly Wise",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": "{{baseUrl}}/testiqo-engine/api/result/monthly-wise-details"
+							},
+							"response": [
+								{
+									"name": "Get Result Details Monthly Wise",
+									"originalRequest": {
+										"method": "GET",
+										"header": [],
+										"url": "{{baseUrl}}/testiqo-engine/api/result/monthly-wise-details"
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Vary",
+											"value": "Origin"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Method"
+										},
+										{
+											"key": "Vary",
+											"value": "Access-Control-Request-Headers"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Date",
+											"value": "Wed, 19 Jul 2023 12:54:55 GMT"
+										},
+										{
+											"key": "Keep-Alive",
+											"value": "timeout=60"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"resultCode\": 1001,\n    \"resultMessage\": \"Success\",\n    \"data\": []\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

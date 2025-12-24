@@ -1,0 +1,22 @@
+name: Build App
+on:
+  workflow_dispatch: {}
+  pull_request:
+    types: [opened, reopened, review_requested]
+    branches:
+      - '*'
+jobs:
+  tests-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get Code
+        uses: actions/checkout@v3
+      - name: Install Java
+        uses: actions/setup-java@v3
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+      - name: test and build project with Gradle
+        uses:  gradle/gradle-build-action@v2
+        with:
+          arguments: clean check build

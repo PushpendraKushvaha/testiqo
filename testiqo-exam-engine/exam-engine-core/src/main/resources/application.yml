@@ -1,0 +1,34 @@
+server:
+  port: 8082
+  servlet:
+    contextPath: "/testiqo-engine"
+
+spring:
+  application:
+    name: EXAM-ENGINE
+  config:
+    import: optional:configserver:http://localhost:9093
+  cloud:
+    uri: http://localhost:9093
+    label: develop
+  jpa:
+    hibernate:
+      ddl-auto: update
+      dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/exams
+    username: postgres
+    password: root
+
+#flyway:
+#  url : jdbc:postgresql://localhost:5432/exams
+#  schemas : exams
+#  user : postgres
+#  password : root
+
+cors:
+  mapping:
+    endpoints: "/api/**"
+  allowed:
+    origin: "http://localhost:3000"

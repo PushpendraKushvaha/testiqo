@@ -1,0 +1,4 @@
+# Project exclude paths
+/testiqo-exam-engine/build/
+/testiqo-exam-engine/exam-engine-client/build/
+/testiqo-exam-engine/exam-engine-core/build/
